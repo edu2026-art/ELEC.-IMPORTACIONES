@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELECIMPORTACIONES</title>
+
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <img src="img/logo.jpg" alt="Logo ELECIMPORTACIONES" class="logo">
+
+    <h1>⚡ ELEC IMPORTACIONES</h1>
+    <p>📞 Pedidos y consultas: 73282616</p>
+
+</header>
+
+<nav class="nav">
+    <a href="#habitacion">Habitación</a>
+    <a href="#cocina">Cocina</a>
+    <a href="#sala">Sala</a>
+    <a href="#bano">Baño</a>
+    <a href="#limpieza">Limpieza</a>
+    <a href="#carrito">🛒 Carrito</a>
+</nav>
+
+<section class="banner">
+    <h2>Tienda de electrodomésticos moderna</h2>
+    <p>Conectando tu hogar con innovación</p>
+    </section>
+
+<!-- HABITACIÓN -->
+<h2 id="habitacion" class="titulo">🏠 Habitación y Tecnología</h2>
+
+<section class="grid">
+
+<div class="card">
+<img src="img/celular_economico.png">
+<h3>Celular Económico</h3>
+<p>64GB - 5000mAh</p>
+<strong>Bs 900</strong>
+<button onclick="agregar('Celular Económico',900)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/celular_media.png">
+<h3>Celular Gama Media</h3>
+<p>128GB - 50MP</p>
+<strong>Bs 1800</strong>
+<button onclick="agregar('Celular Media',1800)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/celular_alta.png">
+<h3>Celular Gama Alta</h3>
+<p>256GB - Cámara Pro</p>
+<strong>Bs 4500</strong>
+<button onclick="agregar('Celular Alta',4500)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/plancha.png">
+<h3>Plancha</h3>
+<p>Vapor regulable</p>
+<strong>Bs 150</strong>
+<button onclick="agregar('Plancha',150)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/ventilador.png">
+<h3>Ventilador</h3>
+<p>3 velocidades</p>
+<strong>Bs 350</strong>
+<button onclick="agregar('Ventilador',350)">Agregar</button>
+</div>
+
+</section>
+
+<!-- COCINA -->
+<h2 id="cocina" class="titulo">🍳 Cocina</h2>
+
+<section class="grid">
+
+<div class="card">
+<img src="img/cocina.jpeg">
+<h3>Cocina a Gas</h3>
+<p>5 hornillas</p>
+<strong>Bs 5200</strong>
+<button onclick="agregar('Cocina',5200)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/microondas.png">
+<h3>Microondas</h3>
+<p>20 litros digital</p>
+<strong>Bs 1100</strong>
+<button onclick="agregar('Microondas',1100)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/licuadora.png">
+<h3>Licuadora</h3>
+<p>600W vidrio</p>
+<strong>Bs 780</strong>
+<button onclick="agregar('Licuadora',780)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/refrigerador.png">
+<h3>Refrigerador</h3>
+<p>250 litros</p>
+<strong>Bs 8900</strong>
+<button onclick="agregar('Refrigerador',8900)">Agregar</button>
+</div>
+
+</section>
+
+<!-- SALA -->
+<h2 id="sala" class="titulo">🛋️ Sala</h2>
+
+<section class="grid">
+
+<div class="card">
+<img src="img/televisor.png">
+<h3>Smart TV 43"</h3>
+<p>Full HD WiFi</p>
+<strong>Bs 3700</strong>
+<button onclick="agregar('TV',3700)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="img/aspiradora.png">
+<h3>Aspiradora Inteligente</h3>
+<p>Limpieza automática</p>
+<strong>Bs 1900</strong>
+<button onclick="agregar('Aspiradora',1900)">Agregar</button>
+</div>
+
+</section>
+
+<!-- BAÑO -->
+<h2 id="bano" class="titulo">🚿 Baño</h2>
+
+<section class="grid">
+
+<div class="card">
+<img src="img/secador.png">
+<h3>Secador de Cabello</h3>
+<p>3 niveles</p>
+<strong>Bs 280</strong>
+<button onclick="agregar('Secador',280)">Agregar</button>
+</div>
+
+</section>
+
+<!-- LIMPIEZA -->
+<h2 id="limpieza" class="titulo">🧹 Limpieza</h2>
+
+<section class="grid">
+
+<div class="card">
+<img src="img/lavadora.png">
+<h3>Lavadora Automática</h3>
+<p>12kg</p>
+<strong>Bs 3600</strong>
+<button onclick="agregar('Lavadora',3600)">Agregar</button>
+</div>
+
+</section>
+
+<!-- CARRITO -->
+<section id="carrito" class="carrito">
+<h2>🛒 Carrito de Compras</h2>
+<ul id="lista"></ul>
+<h3>Total: Bs <span id="total">0</span></h3>
+</section>
+
+<footer>
+<h3>ELECIMPORTACIONES</h3>
+<p>📞 WhatsApp: 73282616</p>
+
+<div class="redes">
+<a href="https://www.facebook.com" target="_blank">Facebook</a>
+<a href="https://www.instagram.com" target="_blank">Instagram</a>
+<a href="https://www.tiktok.com" target="_blank">TikTok</a>
+<a href="https://wa.me/59173282616?text=Hola%20ELECIMPORTACIONES,%20vi%20su%20cat%C3%A1logo%20y%20deseo%20m%C3%A1s%20informaci%C3%B3n." target="_blank">
+    WhatsApp
+</a>    
+</div>
+
+<p>© 2026 ELECIMPORTACIONES - Todos los derechos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
